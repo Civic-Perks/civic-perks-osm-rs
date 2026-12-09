@@ -1,0 +1,141 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "RS",
+  "name": "Serbia"
+ },
+ "at": "2026-12-09T15:45:42Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 135307,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 9960,
+   "bytes": 899866,
+   "south": 42.227,
+   "north": 43.3019
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 9476,
+   "bytes": 899739,
+   "south": 43.3019,
+   "north": 43.5835
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 10005,
+   "bytes": 899724,
+   "south": 43.5835,
+   "north": 43.8576
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 9377,
+   "bytes": 899771,
+   "south": 43.8575,
+   "north": 44.0412
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 9612,
+   "bytes": 899752,
+   "south": 44.0412,
+   "north": 44.3732
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 8780,
+   "bytes": 899836,
+   "south": 44.3731,
+   "north": 44.6535
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 9840,
+   "bytes": 899774,
+   "south": 44.6534,
+   "north": 44.7663
+  },
+  {
+   "file": "places/part-0008.json",
+   "count": 9972,
+   "bytes": 899805,
+   "south": 44.7663,
+   "north": 44.801
+  },
+  {
+   "file": "places/part-0009.json",
+   "count": 10081,
+   "bytes": 899727,
+   "south": 44.8009,
+   "north": 44.8162
+  },
+  {
+   "file": "places/part-0010.json",
+   "count": 9784,
+   "bytes": 899775,
+   "south": 44.8161,
+   "north": 44.8638
+  },
+  {
+   "file": "places/part-0011.json",
+   "count": 10010,
+   "bytes": 899771,
+   "south": 44.8638,
+   "north": 45.1458
+  },
+  {
+   "file": "places/part-0012.json",
+   "count": 10159,
+   "bytes": 899740,
+   "south": 45.1457,
+   "north": 45.2615
+  },
+  {
+   "file": "places/part-0013.json",
+   "count": 10484,
+   "bytes": 899778,
+   "south": 45.2614,
+   "north": 45.6787
+  },
+  {
+   "file": "places/part-0014.json",
+   "count": 7767,
+   "bytes": 655114,
+   "south": 45.6786,
+   "north": 46.257
+  }
+ ],
+ "bytes": 12352172,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 9265,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 8513,
+    "bytes": 899812,
+    "south": 42.2584,
+    "north": 45.1638
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 752,
+    "bytes": 81053,
+    "south": 45.1642,
+    "north": 46.1787
+   }
+  ],
+  "bytes": 980865
+ },
+ "repository": "civic-perks-osm-rs",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
