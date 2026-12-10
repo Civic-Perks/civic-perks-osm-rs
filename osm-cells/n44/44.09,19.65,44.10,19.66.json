@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":44.09,"west":19.65,"north":44.1,"east":19.66},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12064346345",44.09007,19.65986,"","amenity/drinking_water"],["node/12754633112",44.09013,19.65974,"MIF Petrol","amenity/fuel"]]}

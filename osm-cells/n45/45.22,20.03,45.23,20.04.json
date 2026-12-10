@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.22,"west":20.03,"north":45.23,"east":20.04},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/244104743",45.22276,20.03802,"","amenity/parking"],["node/9192408910",45.22393,20.03937,"Kovilj - Okretnica","highway/bus_stop"]]}
